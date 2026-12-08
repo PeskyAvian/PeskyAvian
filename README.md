@@ -1,17 +1,4 @@
-
 <p align="center">
-<img src="https://media.tenor.com/5K7GJiDJ8lUAAAAM/branzy-branzycraft.gif" width="55%" />
-<p align="center">
-  Just a happy guy
-  <p align="center">
-  I want to say im Branzys number 1 fan but theres probably someone with a shrine of him-
-<p align="center">
-  In my eyes, Im his number 1 fan.
-  
-<p align="center">
-  <p align="center">
-<img width="523" height="789" alt="Image" src="https://github.com/user-attachments/assets/ebcf5b19-b4cc-423c-b51e-1180ebd9e8cd" />
-<p align="center">
-I made this wallpaper or whatever myself, you can use it if you want
-
-
+<img width="472" height="529" alt="Untitled" src="https://github.com/user-attachments/assets/9a7af6c7-0fd2-4e85-a435-cec0ac2ce33b" />
+<p align="center" >
+  Remaking Github :P 
